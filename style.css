@@ -1,0 +1,323 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    box-sizing: border-box;
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0b0b;
+    color: white;
+    position: relative;
+}
+
+/* ================= NAVBAR ================= */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 30px;
+    position: relative;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+nav ul li a:hover {
+    color: red;
+}
+
+/* ================= ABOUT (HOVER BOX) ================= */
+.about-menu {
+    position: relative;
+}
+
+.about-box {
+    position: absolute;
+    top: 40px;
+    left: 0;
+    width: 260px;
+    background: rgba(20, 20, 20, 0.95);
+    padding: 15px;
+    border-radius: 10px;
+    display: none;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.4);
+    backdrop-filter: blur(10px);
+    animation: floatBox 0.3s ease;
+    z-index: 999;
+}
+
+.about-menu:hover .about-box {
+    display: block;
+}
+
+.about-box h3 {
+    margin-bottom: 8px;
+    color: red;
+}
+
+.about-box p {
+    font-size: 13px;
+    color: #ccc;
+    margin-bottom: 5px;
+}
+
+/* ================= HERO ================= */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+    height: 90vh;
+}
+
+.content h1 {
+    font-size: 50px;
+}
+
+.content span {
+    color: red;
+}
+
+.content h2 {
+    margin-top: 10px;
+    color: #ccc;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: red;
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: darkred;
+}
+
+/* Image */
+.image img {
+    width: 300px;
+    border-radius: 20px;
+}
+
+/* ================= MODAL (PROJECTS) ================= */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+}
+
+/* Center popup */
+.modal-content {
+    background: #111;
+    margin: 8% auto;
+    padding: 20px;
+    width: 350px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 20px red;
+    animation: popup 0.3s ease;
+}
+
+/* Close button */
+.close {
+    float: right;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* Project cards */
+.project-card {
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px solid red;
+    border-radius: 10px;
+}
+
+.project-card h3 {
+    color: red;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 5px;
+    padding: 5px 10px;
+    border: 1px solid red;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.project-card a:hover {
+    background: red;
+}
+
+
+#contact {
+    padding: 50px;
+    text-align: center;
+}
+
+#contact h1 {
+    margin-bottom: 20px;
+    color: red;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+/* Contact info */
+.contact-info {
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin: 10px 0;
+    color: #ccc;
+}
+
+/* Form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    margin-bottom: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.contact-form button {
+    background: red;
+    border: none;
+    padding: 10px;
+    color: white;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: darkred;
+}
+
+#skills {
+    padding: 50px;
+    text-align: center;
+}
+
+#skills h1 {
+    margin-bottom: 30px;
+    color: red;
+}
+
+.skills-container {
+    width: 60%;
+    margin: auto;
+}
+
+.skill {
+    margin: 15px 0;
+    text-align: left;
+}
+
+.skill p {
+    margin-bottom: 5px;
+}
+
+/* Bar background */
+.bar {
+    width: 100%;
+    height: 10px;
+    background: #333;
+    border-radius: 10px;
+}
+
+/* Progress fill */
+.progress {
+    height: 10px;
+    border-radius: 10px;
+    background: red;
+}
+
+/* Skill levels */
+.java { width: 80%; }
+.python { width: 75%; }
+.html { width: 90%; }
+.css { width: 85%; }
+.js { width: 70%; }
+.mysql { width: 65%; }
+
+
+
+
+/* ================= ANIMATIONS ================= */
+@keyframes floatBox {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes popup {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* ================= BACKGROUND EFFECT ================= */
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url("https://www.transparenttextures.com/patterns/cubes.png");
+    opacity: 0.05;
+    z-index: -1;
+}
